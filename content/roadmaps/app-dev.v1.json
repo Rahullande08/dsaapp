@@ -1,0 +1,60 @@
+{
+  "id": "app-dev",
+  "version": "1.0.0",
+  "goal": "app-dev",
+  "language": "any",
+  "title": "Mobile App Development Basics",
+  "description": "Build modern mobile UIs with Kotlin, Compose state management, and clean OOP architecture.",
+  "phases": [
+    {
+      "id": "phase-app-1",
+      "title": "Phase 1: Language & UI Foundations",
+      "description": "Learn Kotlin essentials and declarative mobile UI.",
+      "order": 1,
+      "topics": [
+        {
+          "slug": "fundamentals-kotlin",
+          "title": "Kotlin Essentials",
+          "description": "Null safety, data classes, lambdas, and collections.",
+          "whyItMatters": "Modern Android apps rely on concise, null-safe Kotlin.",
+          "prerequisites": [],
+          "estimatedHours": 4,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": { "primary": "res-fund-kotlin-primary" },
+          "problemIds": ["prob-fund-1", "prob-fund-2"]
+        },
+        {
+          "slug": "app-ui",
+          "title": "Declarative Mobile UI & State",
+          "description": "Build responsive screens, lists, navigation, and state hoisting.",
+          "whyItMatters": "Declarative UI powers Jetpack Compose, SwiftUI, and Flutter alike.",
+          "prerequisites": ["fundamentals-kotlin"],
+          "estimatedHours": 6,
+          "difficulty": "SOME_BASICS",
+          "track": "core",
+          "resourceIds": { "primary": "res-app-dev-primary" },
+          "problemIds": ["prob-app-1"],
+          "projectIdea": {
+            "title": "Daily Study Flashcards App",
+            "description": "Build a clean 2-screen mobile app with state persistence and accessible tap targets.",
+            "estimatedMinutes": 90
+          }
+        },
+        {
+          "slug": "oop-design",
+          "title": "App Architecture & OOP",
+          "description": "Separate UI state from repository and data models.",
+          "whyItMatters": "Prevents tangled screen logic as features grow.",
+          "prerequisites": ["app-ui"],
+          "estimatedHours": 3.5,
+          "difficulty": "INTERMEDIATE",
+          "track": "extended",
+          "resourceIds": { "primary": "res-oop-primary" },
+          "problemIds": ["prob-oop-1"]
+        }
+      ]
+    }
+  ]
+}
+

@@ -1,0 +1,298 @@
+{
+  "id": "dsa-java",
+  "version": "1.0.0",
+  "goal": "dsa-interviews",
+  "language": "java",
+  "title": "DSA for Coding Interviews (Java)",
+  "description": "A complete Java Data Structures and Algorithms roadmap using Collections Framework from Big-O to timed mocks.",
+  "phases": [
+    {
+      "id": "phase-1-foundations",
+      "title": "Phase 1: Complexity & Linear Structures",
+      "description": "Build intuition for Big-O cost, arrays, strings, hashing, and sorting in Java.",
+      "order": 1,
+      "topics": [
+        {
+          "slug": "complexity",
+          "title": "Time & Space Complexity",
+          "description": "Estimate runtime and memory before writing Java code using Big-O.",
+          "whyItMatters": "Essential for evaluating ArrayList vs LinkedList vs HashMap trade-offs.",
+          "prerequisites": [],
+          "estimatedHours": 2,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-complexity-primary",
+            "alternative": "res-complexity-alt"
+          },
+          "problemIds": ["prob-comp-1", "prob-comp-2"]
+        },
+        {
+          "slug": "arrays",
+          "title": "Arrays, ArrayList & Two Pointers",
+          "description": "Master Java arrays, ArrayList, prefix sums, and two-pointer sweeps.",
+          "whyItMatters": "Core foundation for nearly half of coding interview questions.",
+          "prerequisites": ["complexity"],
+          "estimatedHours": 5,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-arrays-primary-java",
+            "alternative": "res-arrays-alt"
+          },
+          "problemIds": ["prob-arr-1", "prob-arr-2", "prob-arr-3", "prob-arr-4", "prob-arr-5"]
+        },
+        {
+          "slug": "strings",
+          "title": "Strings, StringBuilder & Sliding Window",
+          "description": "Use StringBuilder, char frequency arrays, and sliding windows efficiently.",
+          "whyItMatters": "Avoiding O(n^2) String concatenation is a classic Java interview check.",
+          "prerequisites": ["arrays"],
+          "estimatedHours": 4,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-strings-primary",
+            "alternative": "res-strings-alt"
+          },
+          "problemIds": ["prob-str-1", "prob-str-2", "prob-str-3", "prob-str-4"]
+        },
+        {
+          "slug": "hashing",
+          "title": "Hashing, HashMap & HashSet",
+          "description": "Use HashMap, HashSet, and computeIfAbsent for O(1) lookups.",
+          "whyItMatters": "Transforms brute-force loops into fast linear solutions.",
+          "prerequisites": ["arrays"],
+          "estimatedHours": 3.5,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-hashing-primary",
+            "alternative": "res-hashing-alt"
+          },
+          "problemIds": ["prob-hash-1", "prob-hash-2", "prob-hash-3"]
+        },
+        {
+          "slug": "sorting",
+          "title": "Sorting & Comparators",
+          "description": "Use Arrays.sort, lambda Comparators, and interval merging.",
+          "whyItMatters": "Clean comparator syntax makes greedy and interval questions effortless.",
+          "prerequisites": ["arrays"],
+          "estimatedHours": 3.5,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-sorting-primary",
+            "alternative": "res-sorting-alt"
+          },
+          "problemIds": ["prob-sort-1", "prob-sort-2", "prob-sort-3"]
+        }
+      ]
+    },
+    {
+      "id": "phase-2-searching-pointers",
+      "title": "Phase 2: Search, Recursion & Linked Structures",
+      "description": "Develop logarithmic search thinking, recursion trees, and node references.",
+      "order": 2,
+      "topics": [
+        {
+          "slug": "binary-search",
+          "title": "Binary Search & Search on Answer",
+          "description": "Write overflow-safe binary search and search on monotonic answers.",
+          "whyItMatters": "Tests boundary precision and logarithmic optimization.",
+          "prerequisites": ["sorting"],
+          "estimatedHours": 4.5,
+          "difficulty": "SOME_BASICS",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-binary-search-primary",
+            "alternative": "res-binary-search-alt"
+          },
+          "problemIds": ["prob-bs-1", "prob-bs-2", "prob-bs-3", "prob-bs-4"]
+        },
+        {
+          "slug": "recursion-backtracking",
+          "title": "Recursion & Backtracking",
+          "description": "Explore combinations, subsets, and constraint search cleanly.",
+          "whyItMatters": "Builds recursive intuition for Trees, Graphs, and DP.",
+          "prerequisites": ["complexity"],
+          "estimatedHours": 4.5,
+          "difficulty": "SOME_BASICS",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-recursion-primary",
+            "alternative": "res-recursion-alt"
+          },
+          "problemIds": ["prob-rec-1", "prob-rec-2", "prob-rec-3"]
+        },
+        {
+          "slug": "linked-list",
+          "title": "Linked Lists & LRU Cache",
+          "description": "Master ListNode manipulation, cycle detection, and doubly linked structures.",
+          "whyItMatters": "Tests null safety and clean class design.",
+          "prerequisites": ["hashing"],
+          "estimatedHours": 4,
+          "difficulty": "SOME_BASICS",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-linked-list-primary",
+            "alternative": "res-linked-list-alt"
+          },
+          "problemIds": ["prob-ll-1", "prob-ll-2", "prob-ll-3"]
+        },
+        {
+          "slug": "stack-queue",
+          "title": "ArrayDeque, Stacks & Monotonic Stack",
+          "description": "Prefer ArrayDeque over legacy Stack for O(n) monotonic patterns.",
+          "whyItMatters": "Modern Java collection best practice in coding interviews.",
+          "prerequisites": ["arrays"],
+          "estimatedHours": 4,
+          "difficulty": "SOME_BASICS",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-stack-queue-primary",
+            "alternative": "res-stack-queue-alt"
+          },
+          "problemIds": ["prob-sq-1", "prob-sq-2", "prob-sq-3"]
+        }
+      ]
+    },
+    {
+      "id": "phase-3-trees-heaps-graphs",
+      "title": "Phase 3: Trees, Heaps & Graphs",
+      "description": "Conquer hierarchical and networked data structures.",
+      "order": 3,
+      "topics": [
+        {
+          "slug": "trees-bst",
+          "title": "Binary Trees & BST",
+          "description": "Practice DFS, BFS with ArrayDeque, and BST invariants.",
+          "whyItMatters": "One of the highest-frequency onsite coding categories.",
+          "prerequisites": ["recursion-backtracking", "stack-queue"],
+          "estimatedHours": 5.5,
+          "difficulty": "INTERMEDIATE",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-trees-primary",
+            "alternative": "res-trees-alt"
+          },
+          "problemIds": ["prob-tree-1", "prob-tree-2", "prob-tree-3", "prob-tree-4"]
+        },
+        {
+          "slug": "heap",
+          "title": "PriorityQueue & Heaps",
+          "description": "Solve Top-K and streaming median problems with Java PriorityQueue.",
+          "whyItMatters": "Essential for K-way merges and scheduling interviews.",
+          "prerequisites": ["trees-bst"],
+          "estimatedHours": 3.5,
+          "difficulty": "INTERMEDIATE",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-heap-primary",
+            "alternative": "res-heap-alt"
+          },
+          "problemIds": ["prob-heap-1", "prob-heap-2", "prob-heap-3"]
+        },
+        {
+          "slug": "graphs",
+          "title": "Graphs, Topological Sort & Shortest Paths",
+          "description": "Build adjacency lists and solve BFS, DFS, Kahn's, and Dijkstra.",
+          "whyItMatters": "Models real backend dependencies, routing, and state graphs.",
+          "prerequisites": ["trees-bst", "heap"],
+          "estimatedHours": 6,
+          "difficulty": "INTERMEDIATE",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-graphs-primary",
+            "alternative": "res-graphs-alt"
+          },
+          "problemIds": ["prob-graph-1", "prob-graph-2", "prob-graph-3"]
+        }
+      ]
+    },
+    {
+      "id": "phase-4-dp-and-mastery",
+      "title": "Phase 4: Dynamic Programming, Specialized Patterns & Interview Mode",
+      "description": "Master optimization, greedy choices, tries, bitmasks, and timed mocks.",
+      "order": 4,
+      "topics": [
+        {
+          "slug": "dynamic-programming",
+          "title": "Dynamic Programming",
+          "description": "Move from recursive memo arrays to bottom-up 1D/2D DP.",
+          "whyItMatters": "Key differentiator in competitive tech interviews.",
+          "prerequisites": ["recursion-backtracking"],
+          "estimatedHours": 6.5,
+          "difficulty": "INTERMEDIATE",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-dp-primary",
+            "alternative": "res-dp-alt"
+          },
+          "problemIds": ["prob-dp-1", "prob-dp-2", "prob-dp-3", "prob-dp-4"]
+        },
+        {
+          "slug": "greedy",
+          "title": "Greedy Algorithms",
+          "description": "Prove local optimal choices for intervals and jumps.",
+          "whyItMatters": "Prevents over-complicating problems that admit O(n log n) greedy passes.",
+          "prerequisites": ["sorting"],
+          "estimatedHours": 3,
+          "difficulty": "INTERMEDIATE",
+          "track": "extended",
+          "resourceIds": {
+            "primary": "res-greedy-primary",
+            "alternative": "res-greedy-alt"
+          },
+          "problemIds": ["prob-greedy-1", "prob-greedy-2"]
+        },
+        {
+          "slug": "trie",
+          "title": "Tries (Prefix Trees)",
+          "description": "Design clean TrieNode classes for fast prefix lookup.",
+          "whyItMatters": "Tests clean Java object modeling + recursion.",
+          "prerequisites": ["trees-bst", "strings"],
+          "estimatedHours": 3,
+          "difficulty": "INTERMEDIATE",
+          "track": "extended",
+          "resourceIds": {
+            "primary": "res-trie-primary",
+            "alternative": "res-trie-alt"
+          },
+          "problemIds": ["prob-trie-1", "prob-trie-2"]
+        },
+        {
+          "slug": "bit-manipulation",
+          "title": "Bit Manipulation",
+          "description": "Apply XOR, bitmasks, and bit shifts cleanly in Java.",
+          "whyItMatters": "Handy for compact state and space optimization follow-ups.",
+          "prerequisites": ["complexity"],
+          "estimatedHours": 2.5,
+          "difficulty": "INTERMEDIATE",
+          "track": "extended",
+          "resourceIds": {
+            "primary": "res-bit-primary",
+            "alternative": "res-bit-alt"
+          },
+          "problemIds": ["prob-bit-1", "prob-bit-2"]
+        },
+        {
+          "slug": "interview-mode",
+          "title": "Interview Mode (Timed Mixed Practice)",
+          "description": "Simulate 45-minute interviews across mixed patterns.",
+          "whyItMatters": "Sharpens problem recognition and clean Java coding under time limits.",
+          "prerequisites": ["graphs", "dynamic-programming"],
+          "estimatedHours": 4,
+          "difficulty": "ADVANCED",
+          "track": "extended",
+          "resourceIds": {
+            "primary": "res-interview-primary",
+            "alternative": "res-interview-alt"
+          },
+          "problemIds": ["prob-int-1", "prob-int-2"]
+        }
+      ]
+    }
+  ]
+}
+

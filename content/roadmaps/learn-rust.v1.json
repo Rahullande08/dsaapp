@@ -1,0 +1,31 @@
+{
+  "id": "learn-rust",
+  "version": "1.0.0",
+  "goal": "learn-programming",
+  "language": "rust",
+  "title": "Learn Rust From Scratch",
+  "description": "Ownership, borrowing, structs, enums, and safe systems programming in Rust.",
+  "phases": [
+    {
+      "id": "phase-learn-rust-1",
+      "title": "Phase 1: Rust Foundations",
+      "description": "Variables, ownership, borrowing, and pattern matching.",
+      "order": 1,
+      "topics": [
+        {
+          "slug": "fundamentals-rust",
+          "title": "The Rust Book: Ownership & Collections",
+          "description": "Learn Cargo, ownership rules, Option/Result, Vec, and HashMap.",
+          "whyItMatters": "Rust teaches fearless systems programming without garbage collection.",
+          "prerequisites": [],
+          "estimatedHours": 6,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": { "primary": "res-fund-rust-primary" },
+          "problemIds": ["prob-fund-1", "prob-fund-2", "prob-arr-1", "prob-hash-1"]
+        }
+      ]
+    }
+  ]
+}
+

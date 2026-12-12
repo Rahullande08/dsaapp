@@ -1,0 +1,111 @@
+{
+  "id": "college-exams",
+  "version": "1.0.0",
+  "goal": "college-exams",
+  "language": "any",
+  "title": "College CS Syllabus & Exam Prep",
+  "description": "Structured coverage of Data Structures, OOP, DBMS/SQL, Operating Systems, and Computer Networks.",
+  "phases": [
+    {
+      "id": "phase-college-1",
+      "title": "Phase 1: Data Structures & OOP",
+      "description": "Core syllabus topics for DS & OOP university exams.",
+      "order": 1,
+      "topics": [
+        {
+          "slug": "complexity",
+          "title": "Asymptotic Analysis & Arrays",
+          "description": "Big-O, Theta, Omega, recurrence basics, and array operations.",
+          "whyItMatters": "Forms the opening unit of university Data Structures courses.",
+          "prerequisites": [],
+          "estimatedHours": 3,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": { "primary": "res-complexity-primary", "alternative": "res-complexity-alt" },
+          "problemIds": ["prob-comp-1", "prob-arr-1"]
+        },
+        {
+          "slug": "linked-list",
+          "title": "Linked Lists, Stacks & Queues",
+          "description": "Singly/doubly linked lists, stack applications, and circular queues.",
+          "whyItMatters": "Core syllabus modules tested in both theory and lab practicals.",
+          "prerequisites": ["complexity"],
+          "estimatedHours": 4.5,
+          "difficulty": "SOME_BASICS",
+          "track": "core",
+          "resourceIds": { "primary": "res-linked-list-primary", "alternative": "res-stack-queue-alt" },
+          "problemIds": ["prob-ll-1", "prob-sq-1"]
+        },
+        {
+          "slug": "trees-bst",
+          "title": "Trees, BST & Graph Traversals",
+          "description": "Traversals, tree height, BST operations, BFS, and DFS.",
+          "whyItMatters": "Major exam weightage in Algorithms & Data Structures.",
+          "prerequisites": ["linked-list"],
+          "estimatedHours": 5,
+          "difficulty": "INTERMEDIATE",
+          "track": "core",
+          "resourceIds": { "primary": "res-trees-primary", "alternative": "res-graphs-alt" },
+          "problemIds": ["prob-tree-1", "prob-tree-2", "prob-graph-1"]
+        },
+        {
+          "slug": "oop-design",
+          "title": "Object-Oriented Programming",
+          "description": "Classes, inheritance, polymorphism, abstraction, and design patterns.",
+          "whyItMatters": "Essential for OOP coursework and practical viva exams.",
+          "prerequisites": [],
+          "estimatedHours": 3.5,
+          "difficulty": "SOME_BASICS",
+          "track": "core",
+          "resourceIds": { "primary": "res-oop-primary" },
+          "problemIds": ["prob-oop-1"]
+        }
+      ]
+    },
+    {
+      "id": "phase-college-2",
+      "title": "Phase 2: Systems & Databases",
+      "description": "DBMS, OS, and Computer Networks syllabus essentials.",
+      "order": 2,
+      "topics": [
+        {
+          "slug": "sql-dbms",
+          "title": "DBMS & SQL",
+          "description": "ER modeling, 1NF/2NF/3NF/BCNF normalization, SQL, and transactions.",
+          "whyItMatters": "High-scoring core CS subject.",
+          "prerequisites": [],
+          "estimatedHours": 4,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": { "primary": "res-sql-primary", "alternative": "res-sql-alt" },
+          "problemIds": ["prob-sql-1", "prob-sql-2"]
+        },
+        {
+          "slug": "operating-systems",
+          "title": "Operating Systems",
+          "description": "Scheduling, synchronization, deadlocks, paging, and virtual memory.",
+          "whyItMatters": "Core systems coursework.",
+          "prerequisites": [],
+          "estimatedHours": 4,
+          "difficulty": "SOME_BASICS",
+          "track": "extended",
+          "resourceIds": { "primary": "res-os-primary" },
+          "problemIds": ["prob-os-1"]
+        },
+        {
+          "slug": "computer-networks",
+          "title": "Computer Networks",
+          "description": "OSI layers, subnetting, TCP congestion control, and DNS/HTTP.",
+          "whyItMatters": "Completes core CS exam preparation.",
+          "prerequisites": [],
+          "estimatedHours": 4,
+          "difficulty": "SOME_BASICS",
+          "track": "extended",
+          "resourceIds": { "primary": "res-networks-primary" },
+          "problemIds": ["prob-net-1"]
+        }
+      ]
+    }
+  ]
+}
+

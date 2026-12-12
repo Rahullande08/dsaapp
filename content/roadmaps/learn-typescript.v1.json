@@ -1,0 +1,43 @@
+{
+  "id": "learn-typescript",
+  "version": "1.0.0",
+  "goal": "learn-programming",
+  "language": "typescript",
+  "title": "Learn TypeScript From Scratch",
+  "description": "Static types, interfaces, generics, and clean problem solving with TypeScript.",
+  "phases": [
+    {
+      "id": "phase-learn-ts-1",
+      "title": "Phase 1: TypeScript Foundations",
+      "description": "Types, unions, interfaces, and typed functions.",
+      "order": 1,
+      "topics": [
+        {
+          "slug": "fundamentals-typescript",
+          "title": "TypeScript Types, Interfaces & Generics",
+          "description": "Add compile-time safety to JavaScript apps and algorithms.",
+          "whyItMatters": "TypeScript is the industry standard for production React & Node apps.",
+          "prerequisites": [],
+          "estimatedHours": 5,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": { "primary": "res-fund-ts-primary", "alternative": "res-fund-js-primary" },
+          "problemIds": ["prob-fund-1", "prob-fund-2", "prob-arr-1"]
+        },
+        {
+          "slug": "hashing",
+          "title": "Typed Maps, Sets & Practice",
+          "description": "Use Record, Map, and Set safely in TypeScript.",
+          "whyItMatters": "Bridges into DSA and full-stack state modeling.",
+          "prerequisites": ["fundamentals-typescript"],
+          "estimatedHours": 3.5,
+          "difficulty": "SOME_BASICS",
+          "track": "extended",
+          "resourceIds": { "primary": "res-hashing-primary" },
+          "problemIds": ["prob-hash-1", "prob-str-2"]
+        }
+      ]
+    }
+  ]
+}
+

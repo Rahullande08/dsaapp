@@ -1,0 +1,308 @@
+{
+  "id": "dsa-cpp",
+  "version": "1.0.0",
+  "goal": "dsa-interviews",
+  "language": "cpp",
+  "title": "DSA for Coding Interviews (C++)",
+  "description": "A complete, pattern-first C++ Data Structures and Algorithms roadmap from complexity basics to timed mock interviews.",
+  "phases": [
+    {
+      "id": "phase-1-foundations",
+      "title": "Phase 1: Complexity & Linear Structures",
+      "description": "Build intuition for Big-O cost, arrays, strings, hashing, and sorting.",
+      "order": 1,
+      "topics": [
+        {
+          "slug": "complexity",
+          "title": "Time & Space Complexity",
+          "description": "Learn to estimate runtime and memory before writing code using Big-O notation.",
+          "whyItMatters": "Every interviewer asks for time and space complexity after you code; knowing constraints also tells you which algorithm can pass.",
+          "prerequisites": [],
+          "estimatedHours": 2,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-complexity-primary",
+            "alternative": "res-complexity-alt"
+          },
+          "problemIds": ["prob-comp-1", "prob-comp-2"]
+        },
+        {
+          "slug": "arrays",
+          "title": "Arrays, Prefix Sums & Two Pointers",
+          "description": "Master std::vector, sliding windows, prefix sums, and two-pointer sweeps.",
+          "whyItMatters": "Arrays appear in nearly 40% of interview screens and form the building block for every harder structure.",
+          "prerequisites": ["complexity"],
+          "estimatedHours": 5,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-arrays-primary-cpp",
+            "alternative": "res-arrays-alt"
+          },
+          "problemIds": ["prob-arr-1", "prob-arr-2", "prob-arr-3", "prob-arr-4", "prob-arr-5"],
+          "projectIdea": {
+            "title": "Mini Stock Profit Analyzer",
+            "description": "Write a small C++ CLI tool that reads daily prices and computes max profit & rolling averages.",
+            "estimatedMinutes": 45
+          }
+        },
+        {
+          "slug": "strings",
+          "title": "Strings & Sliding Window",
+          "description": "Handle palindromes, anagrams, frequency arrays, and variable sliding windows.",
+          "whyItMatters": "String parsing and window invariants test attention to edge cases and clean indexing.",
+          "prerequisites": ["arrays"],
+          "estimatedHours": 4,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-strings-primary",
+            "alternative": "res-strings-alt"
+          },
+          "problemIds": ["prob-str-1", "prob-str-2", "prob-str-3", "prob-str-4"]
+        },
+        {
+          "slug": "hashing",
+          "title": "Hashing, Maps & Sets",
+          "description": "Use unordered_map and unordered_set for O(1) average lookups and grouping.",
+          "whyItMatters": "Hashing is the fastest way to turn an O(n^2) brute force into an O(n) optimal solution.",
+          "prerequisites": ["arrays"],
+          "estimatedHours": 3.5,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-hashing-primary",
+            "alternative": "res-hashing-alt"
+          },
+          "problemIds": ["prob-hash-1", "prob-hash-2", "prob-hash-3"]
+        },
+        {
+          "slug": "sorting",
+          "title": "Sorting & Intervals",
+          "description": "Understand merge sort, quicksort, custom C++ comparators, and interval merging.",
+          "whyItMatters": "Sorting unlocks greedy choices, two-pointer passes, and clean interval scheduling.",
+          "prerequisites": ["arrays"],
+          "estimatedHours": 3.5,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-sorting-primary",
+            "alternative": "res-sorting-alt"
+          },
+          "problemIds": ["prob-sort-1", "prob-sort-2", "prob-sort-3"]
+        }
+      ]
+    },
+    {
+      "id": "phase-2-searching-pointers",
+      "title": "Phase 2: Search, Recursion & Linked Structures",
+      "description": "Develop logarithmic search thinking, recursion trees, and pointer discipline.",
+      "order": 2,
+      "topics": [
+        {
+          "slug": "binary-search",
+          "title": "Binary Search & Search on Answer",
+          "description": "Apply binary search to sorted arrays, rotated arrays, and monotonic answer spaces.",
+          "whyItMatters": "Binary search on answer is one of the highest-leverage patterns in big tech interviews.",
+          "prerequisites": ["sorting"],
+          "estimatedHours": 4.5,
+          "difficulty": "SOME_BASICS",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-binary-search-primary",
+            "alternative": "res-binary-search-alt"
+          },
+          "problemIds": ["prob-bs-1", "prob-bs-2", "prob-bs-3", "prob-bs-4"]
+        },
+        {
+          "slug": "recursion-backtracking",
+          "title": "Recursion & Backtracking",
+          "description": "Explore decision trees cleanly using choose, explore, and unchoose.",
+          "whyItMatters": "Backtracking teaches the state-tree thinking needed for Trees, Graphs, and DP.",
+          "prerequisites": ["complexity"],
+          "estimatedHours": 4.5,
+          "difficulty": "SOME_BASICS",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-recursion-primary",
+            "alternative": "res-recursion-alt"
+          },
+          "problemIds": ["prob-rec-1", "prob-rec-2", "prob-rec-3"]
+        },
+        {
+          "slug": "linked-list",
+          "title": "Linked Lists & LRU Cache",
+          "description": "Master pointer reversal, dummy nodes, cycle detection, and doubly linked lists.",
+          "whyItMatters": "Tests low-level pointer safety and underpins classic design problems like LRU Cache.",
+          "prerequisites": ["hashing"],
+          "estimatedHours": 4,
+          "difficulty": "SOME_BASICS",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-linked-list-primary",
+            "alternative": "res-linked-list-alt"
+          },
+          "problemIds": ["prob-ll-1", "prob-ll-2", "prob-ll-3"]
+        },
+        {
+          "slug": "stack-queue",
+          "title": "Stacks, Queues & Monotonic Stack",
+          "description": "Use stacks for nested structures and monotonic stacks for next-greater patterns.",
+          "whyItMatters": "Monotonic stacks solve tricky O(n) range and histogram problems cleanly.",
+          "prerequisites": ["arrays"],
+          "estimatedHours": 4,
+          "difficulty": "SOME_BASICS",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-stack-queue-primary",
+            "alternative": "res-stack-queue-alt"
+          },
+          "problemIds": ["prob-sq-1", "prob-sq-2", "prob-sq-3"]
+        }
+      ]
+    },
+    {
+      "id": "phase-3-trees-heaps-graphs",
+      "title": "Phase 3: Trees, Heaps & Graphs",
+      "description": "Conquer hierarchical and networked data structures.",
+      "order": 3,
+      "topics": [
+        {
+          "slug": "trees-bst",
+          "title": "Binary Trees & BST",
+          "description": "Practice preorder/inorder/postorder DFS, BFS level order, and BST invariants.",
+          "whyItMatters": "Tree recursion is one of the most frequent onsite interview categories.",
+          "prerequisites": ["recursion-backtracking", "stack-queue"],
+          "estimatedHours": 5.5,
+          "difficulty": "INTERMEDIATE",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-trees-primary",
+            "alternative": "res-trees-alt"
+          },
+          "problemIds": ["prob-tree-1", "prob-tree-2", "prob-tree-3", "prob-tree-4"]
+        },
+        {
+          "slug": "heap",
+          "title": "Heaps & Priority Queues",
+          "description": "Solve Top-K, K-way merge, and streaming median problems with priority_queue.",
+          "whyItMatters": "Whenever you see 'Top K' or 'Kth smallest/largest', heaps give the clean optimal solution.",
+          "prerequisites": ["trees-bst"],
+          "estimatedHours": 3.5,
+          "difficulty": "INTERMEDIATE",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-heap-primary",
+            "alternative": "res-heap-alt"
+          },
+          "problemIds": ["prob-heap-1", "prob-heap-2", "prob-heap-3"]
+        },
+        {
+          "slug": "graphs",
+          "title": "Graphs, Topological Sort & Shortest Paths",
+          "description": "Model grids and dependency networks using BFS, DFS, Kahn's algorithm, and Dijkstra.",
+          "whyItMatters": "Graphs model real systems — dependencies, routing, and networks — and appear in almost every final loop.",
+          "prerequisites": ["trees-bst", "heap"],
+          "estimatedHours": 6,
+          "difficulty": "INTERMEDIATE",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-graphs-primary",
+            "alternative": "res-graphs-alt"
+          },
+          "problemIds": ["prob-graph-1", "prob-graph-2", "prob-graph-3"],
+          "projectIdea": {
+            "title": "Shortest Path City Explorer",
+            "description": "Build a weighted graph CLI in C++ that finds fastest routes between hubs using Dijkstra.",
+            "estimatedMinutes": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": "phase-4-dp-and-mastery",
+      "title": "Phase 4: Dynamic Programming, Specialized Patterns & Interview Mode",
+      "description": "Master optimization, greedy choices, tries, bitmasks, and timed mocks.",
+      "order": 4,
+      "topics": [
+        {
+          "slug": "dynamic-programming",
+          "title": "Dynamic Programming",
+          "description": "Convert exponential recursion into memoized and tabulated 1D/2D DP.",
+          "whyItMatters": "DP tests how clearly you define subproblem states and transitions under pressure.",
+          "prerequisites": ["recursion-backtracking"],
+          "estimatedHours": 6.5,
+          "difficulty": "INTERMEDIATE",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-dp-primary",
+            "alternative": "res-dp-alt"
+          },
+          "problemIds": ["prob-dp-1", "prob-dp-2", "prob-dp-3", "prob-dp-4"]
+        },
+        {
+          "slug": "greedy",
+          "title": "Greedy Algorithms",
+          "description": "Prove local optimal choices for intervals, jumps, and scheduling.",
+          "whyItMatters": "Helps you distinguish when a simple greedy pass beats heavy DP.",
+          "prerequisites": ["sorting"],
+          "estimatedHours": 3,
+          "difficulty": "INTERMEDIATE",
+          "track": "extended",
+          "resourceIds": {
+            "primary": "res-greedy-primary",
+            "alternative": "res-greedy-alt"
+          },
+          "problemIds": ["prob-greedy-1", "prob-greedy-2"]
+        },
+        {
+          "slug": "trie",
+          "title": "Tries (Prefix Trees)",
+          "description": "Build fast prefix dictionaries for autocomplete and word search.",
+          "whyItMatters": "Classic data structure design question that pairs naturally with backtracking.",
+          "prerequisites": ["trees-bst", "strings"],
+          "estimatedHours": 3,
+          "difficulty": "INTERMEDIATE",
+          "track": "extended",
+          "resourceIds": {
+            "primary": "res-trie-primary",
+            "alternative": "res-trie-alt"
+          },
+          "problemIds": ["prob-trie-1", "prob-trie-2"]
+        },
+        {
+          "slug": "bit-manipulation",
+          "title": "Bit Manipulation",
+          "description": "Use XOR, bitmasks, and bit shifts for compact state and O(1) space tricks.",
+          "whyItMatters": "Appears as clean follow-ups to optimize space or handle subset masks.",
+          "prerequisites": ["complexity"],
+          "estimatedHours": 2.5,
+          "difficulty": "INTERMEDIATE",
+          "track": "extended",
+          "resourceIds": {
+            "primary": "res-bit-primary",
+            "alternative": "res-bit-alt"
+          },
+          "problemIds": ["prob-bit-1", "prob-bit-2"]
+        },
+        {
+          "slug": "interview-mode",
+          "title": "Interview Mode (Timed Mixed Practice)",
+          "description": "Simulate 45-minute interviews combining graphs, heaps, and clear verbal explanation.",
+          "whyItMatters": "Knowing patterns isn't enough until you can pick the right one without topic hints on the clock.",
+          "prerequisites": ["graphs", "dynamic-programming"],
+          "estimatedHours": 4,
+          "difficulty": "ADVANCED",
+          "track": "extended",
+          "resourceIds": {
+            "primary": "res-interview-primary",
+            "alternative": "res-interview-alt"
+          },
+          "problemIds": ["prob-int-1", "prob-int-2"]
+        }
+      ]
+    }
+  ]
+}
+

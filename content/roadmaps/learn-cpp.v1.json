@@ -1,0 +1,68 @@
+{
+  "id": "learn-cpp",
+  "version": "1.0.0",
+  "goal": "learn-programming",
+  "language": "cpp",
+  "title": "Learn C++ From Scratch",
+  "description": "Start from zero: variables, loops, functions, STL vectors, and first problem solving in C++.",
+  "phases": [
+    {
+      "id": "phase-learn-cpp-1",
+      "title": "Phase 1: C++ Syntax & Logic",
+      "description": "Write your first programs with variables, conditions, loops, and functions.",
+      "order": 1,
+      "topics": [
+        {
+          "slug": "fundamentals-cpp",
+          "title": "C++ Basics, Loops & Functions",
+          "description": "Set up a compiler, learn variables, conditionals, loops, functions, and references.",
+          "whyItMatters": "Solid syntax comfort prevents silly bugs when you move to problem solving.",
+          "prerequisites": [],
+          "estimatedHours": 5,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": { "primary": "res-fund-cpp-primary", "alternative": "res-fund-cpp-alt" },
+          "problemIds": ["prob-fund-1", "prob-fund-2"],
+          "projectIdea": {
+            "title": "CLI Grade & GPA Calculator",
+            "description": "Build a C++ console calculator using functions and std::vector.",
+            "estimatedMinutes": 45
+          }
+        },
+        {
+          "slug": "arrays",
+          "title": "Vectors, Arrays & Strings",
+          "description": "Store collections with std::vector and std::string.",
+          "whyItMatters": "Vectors and strings are the core tools in almost every C++ program.",
+          "prerequisites": ["fundamentals-cpp"],
+          "estimatedHours": 4.5,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": { "primary": "res-arrays-primary-cpp", "alternative": "res-strings-primary" },
+          "problemIds": ["prob-comp-1", "prob-arr-1", "prob-str-1"]
+        }
+      ]
+    },
+    {
+      "id": "phase-learn-cpp-2",
+      "title": "Phase 2: Maps, Complexity & Next Steps",
+      "description": "Bridge into efficient problem solving.",
+      "order": 2,
+      "topics": [
+        {
+          "slug": "hashing",
+          "title": "Maps, Sets & Complexity Basics",
+          "description": "Use unordered_map and learn basic Big-O runtime intuition.",
+          "whyItMatters": "Prepares you smoothly for DSA and college labs.",
+          "prerequisites": ["arrays"],
+          "estimatedHours": 3.5,
+          "difficulty": "SOME_BASICS",
+          "track": "extended",
+          "resourceIds": { "primary": "res-hashing-primary", "alternative": "res-complexity-primary" },
+          "problemIds": ["prob-hash-1", "prob-str-2"]
+        }
+      ]
+    }
+  ]
+}
+

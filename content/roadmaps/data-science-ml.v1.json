@@ -1,0 +1,68 @@
+{
+  "id": "data-science-ml",
+  "version": "1.0.0",
+  "goal": "data-science-ml",
+  "language": "any",
+  "title": "Data Science & ML Basics",
+  "description": "Learn Python data fluency, SQL querying, and practical machine learning workflows.",
+  "phases": [
+    {
+      "id": "phase-ds-1",
+      "title": "Phase 1: Python & SQL for Data",
+      "description": "Master Python data structures and SQL analysis.",
+      "order": 1,
+      "topics": [
+        {
+          "slug": "fundamentals-python",
+          "title": "Python Foundations for Data",
+          "description": "Lists, dictionaries, comprehensions, functions, and file handling.",
+          "whyItMatters": "Clean Python makes Pandas and NumPy intuitive.",
+          "prerequisites": [],
+          "estimatedHours": 4,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": { "primary": "res-fund-python-primary", "alternative": "res-fund-python-alt" },
+          "problemIds": ["prob-fund-1", "prob-fund-2"]
+        },
+        {
+          "slug": "sql-dbms",
+          "title": "SQL Data Querying",
+          "description": "Filtering, grouping, joins, and window logic for analytics.",
+          "whyItMatters": "Data roles require extracting clean datasets directly from SQL warehouses.",
+          "prerequisites": [],
+          "estimatedHours": 4,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": { "primary": "res-sql-primary", "alternative": "res-sql-alt" },
+          "problemIds": ["prob-sql-1", "prob-sql-2"]
+        }
+      ]
+    },
+    {
+      "id": "phase-ds-2",
+      "title": "Phase 2: Pandas & Machine Learning Basics",
+      "description": "Explore datasets, feature cleaning, and your first predictive models.",
+      "order": 2,
+      "topics": [
+        {
+          "slug": "ds-ml-basics",
+          "title": "Pandas & Intro Machine Learning",
+          "description": "Train/validation splits, decision trees, underfitting/overfitting, and model evaluation.",
+          "whyItMatters": "Gives you an end-to-end ML workflow from CSV to validated predictions.",
+          "prerequisites": ["fundamentals-python", "sql-dbms"],
+          "estimatedHours": 6,
+          "difficulty": "SOME_BASICS",
+          "track": "core",
+          "resourceIds": { "primary": "res-ds-ml-primary" },
+          "problemIds": ["prob-ds-1"],
+          "projectIdea": {
+            "title": "Student Exam Score Predictor",
+            "description": "Clean a public CSV dataset and evaluate a baseline regression/tree model.",
+            "estimatedMinutes": 75
+          }
+        }
+      ]
+    }
+  ]
+}
+

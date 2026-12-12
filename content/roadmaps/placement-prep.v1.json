@@ -1,0 +1,123 @@
+{
+  "id": "placement-prep",
+  "version": "1.0.0",
+  "goal": "placement-prep",
+  "language": "any",
+  "title": "Placement Preparation (DSA + CS Fundamentals)",
+  "description": "Balanced campus & off-campus placement sprint covering Core DSA, OOP, SQL/DBMS, OS, Networks, and System Design.",
+  "phases": [
+    {
+      "id": "phase-place-1",
+      "title": "Phase 1: Core Interview DSA",
+      "description": "High-yield coding interview patterns tested in online assessments and tech rounds.",
+      "order": 1,
+      "topics": [
+        {
+          "slug": "arrays",
+          "title": "Arrays, Hashing & Two Pointers",
+          "description": "Solve foundational array and frequency map problems quickly.",
+          "whyItMatters": "Appears in virtually every Online Assessment (OA).",
+          "prerequisites": [],
+          "estimatedHours": 5,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": { "primary": "res-arrays-alt", "alternative": "res-hashing-primary" },
+          "problemIds": ["prob-arr-1", "prob-arr-2", "prob-arr-3", "prob-hash-1"]
+        },
+        {
+          "slug": "binary-search",
+          "title": "Binary Search & Sorting",
+          "description": "Logarithmic search and interval merging.",
+          "whyItMatters": "Classic Round 1 technical screening pattern.",
+          "prerequisites": ["arrays"],
+          "estimatedHours": 4,
+          "difficulty": "SOME_BASICS",
+          "track": "core",
+          "resourceIds": { "primary": "res-binary-search-primary" },
+          "problemIds": ["prob-bs-1", "prob-bs-2", "prob-sort-2"]
+        },
+        {
+          "slug": "trees-bst",
+          "title": "Trees, Graphs & Core DP",
+          "description": "Essential tree traversals, BFS/DFS, and 1D DP.",
+          "whyItMatters": "Separates selected candidates in Round 2 interviews.",
+          "prerequisites": ["binary-search"],
+          "estimatedHours": 6,
+          "difficulty": "INTERMEDIATE",
+          "track": "core",
+          "resourceIds": { "primary": "res-trees-primary", "alternative": "res-dp-primary" },
+          "problemIds": ["prob-tree-1", "prob-tree-2", "prob-graph-1", "prob-dp-1", "prob-dp-2"]
+        }
+      ]
+    },
+    {
+      "id": "phase-place-2",
+      "title": "Phase 2: CS Core Subjects",
+      "description": "DBMS, OOP, Operating Systems, Networks, and System Design basics.",
+      "order": 2,
+      "topics": [
+        {
+          "slug": "sql-dbms",
+          "title": "SQL & DBMS",
+          "description": "SQL joins, normalization, ACID properties, and indexing.",
+          "whyItMatters": "Asked in almost every campus technical interview.",
+          "prerequisites": [],
+          "estimatedHours": 4,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": { "primary": "res-sql-primary", "alternative": "res-sql-alt" },
+          "problemIds": ["prob-sql-1", "prob-sql-2"]
+        },
+        {
+          "slug": "oop-design",
+          "title": "Object-Oriented Programming",
+          "description": "Encapsulation, polymorphism, inheritance, and SOLID principles.",
+          "whyItMatters": "Frequently tested via both theory and machine coding rounds.",
+          "prerequisites": [],
+          "estimatedHours": 3.5,
+          "difficulty": "SOME_BASICS",
+          "track": "core",
+          "resourceIds": { "primary": "res-oop-primary" },
+          "problemIds": ["prob-oop-1"]
+        },
+        {
+          "slug": "operating-systems",
+          "title": "Operating Systems",
+          "description": "Processes vs threads, CPU scheduling, deadlocks, and virtual memory.",
+          "whyItMatters": "Top CS core interview subject alongside DBMS.",
+          "prerequisites": [],
+          "estimatedHours": 4,
+          "difficulty": "SOME_BASICS",
+          "track": "core",
+          "resourceIds": { "primary": "res-os-primary" },
+          "problemIds": ["prob-os-1"]
+        },
+        {
+          "slug": "computer-networks",
+          "title": "Computer Networks",
+          "description": "OSI/TCP-IP layers, HTTP/HTTPS, DNS, and TCP handshake.",
+          "whyItMatters": "Essential for full-stack and backend interview rounds.",
+          "prerequisites": [],
+          "estimatedHours": 3.5,
+          "difficulty": "SOME_BASICS",
+          "track": "extended",
+          "resourceIds": { "primary": "res-networks-primary" },
+          "problemIds": ["prob-net-1"]
+        },
+        {
+          "slug": "system-design-basics",
+          "title": "System Design Basics",
+          "description": "Load balancing, caching, database scaling, and rate limiting.",
+          "whyItMatters": "Great differentiator for top-tier product companies.",
+          "prerequisites": ["sql-dbms", "computer-networks"],
+          "estimatedHours": 4,
+          "difficulty": "INTERMEDIATE",
+          "track": "extended",
+          "resourceIds": { "primary": "res-sysdesign-primary" },
+          "problemIds": ["prob-sys-1"]
+        }
+      ]
+    }
+  ]
+}
+

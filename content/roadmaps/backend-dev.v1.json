@@ -1,0 +1,90 @@
+{
+  "id": "backend-dev",
+  "version": "1.0.0",
+  "goal": "backend-dev",
+  "language": "any",
+  "title": "Backend Engineering Foundations",
+  "description": "Build reliable APIs, relational databases, networking literacy, and scalable system design basics.",
+  "phases": [
+    {
+      "id": "phase-be-1",
+      "title": "Phase 1: APIs, Databases & Networking",
+      "description": "Master server endpoints, SQL queries, and HTTP/TCP internals.",
+      "order": 1,
+      "topics": [
+        {
+          "slug": "backend-apis",
+          "title": "REST APIs, Validation & Auth",
+          "description": "Design predictable HTTP APIs, middleware, and session/token authentication.",
+          "whyItMatters": "Every backend role revolves around clean, secure API contracts.",
+          "prerequisites": [],
+          "estimatedHours": 5,
+          "difficulty": "SOME_BASICS",
+          "track": "core",
+          "resourceIds": { "primary": "res-web-node-primary" },
+          "problemIds": ["prob-web-2"]
+        },
+        {
+          "slug": "sql-dbms",
+          "title": "SQL, Indexing & Transactions",
+          "description": "Write joins, aggregations, normalize schemas, and understand ACID & B-tree indexes.",
+          "whyItMatters": "Slow queries cause most real-world backend outages.",
+          "prerequisites": ["backend-apis"],
+          "estimatedHours": 5,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-sql-primary",
+            "alternative": "res-sql-alt"
+          },
+          "problemIds": ["prob-sql-1", "prob-sql-2"]
+        },
+        {
+          "slug": "computer-networks",
+          "title": "HTTP, DNS, TCP/IP & TLS",
+          "description": "Understand how requests travel from browser to load balancer to database.",
+          "whyItMatters": "Helps you debug latency, timeouts, and CORS/TLS issues quickly.",
+          "prerequisites": [],
+          "estimatedHours": 4,
+          "difficulty": "SOME_BASICS",
+          "track": "core",
+          "resourceIds": { "primary": "res-networks-primary" },
+          "problemIds": ["prob-net-1"]
+        }
+      ]
+    },
+    {
+      "id": "phase-be-2",
+      "title": "Phase 2: OOP & System Design Basics",
+      "description": "Structure maintainable services that scale.",
+      "order": 2,
+      "topics": [
+        {
+          "slug": "oop-design",
+          "title": "Clean OOP & Design Patterns",
+          "description": "Apply SOLID, dependency injection, and clean domain boundaries.",
+          "whyItMatters": "Keeps backend codebases testable as teams grow.",
+          "prerequisites": ["backend-apis"],
+          "estimatedHours": 4,
+          "difficulty": "SOME_BASICS",
+          "track": "extended",
+          "resourceIds": { "primary": "res-oop-primary" },
+          "problemIds": ["prob-oop-1"]
+        },
+        {
+          "slug": "system-design-basics",
+          "title": "Caching, Queues & Load Balancing",
+          "description": "Learn Redis caching patterns, async queues, and horizontal scaling.",
+          "whyItMatters": "Core topics for backend interviews and production architecture.",
+          "prerequisites": ["sql-dbms", "computer-networks"],
+          "estimatedHours": 5,
+          "difficulty": "INTERMEDIATE",
+          "track": "extended",
+          "resourceIds": { "primary": "res-sysdesign-primary" },
+          "problemIds": ["prob-sys-1"]
+        }
+      ]
+    }
+  ]
+}
+

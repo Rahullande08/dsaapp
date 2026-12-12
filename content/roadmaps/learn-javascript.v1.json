@@ -1,0 +1,48 @@
+{
+  "id": "learn-javascript",
+  "version": "1.0.0",
+  "goal": "learn-programming",
+  "language": "javascript",
+  "title": "Learn JavaScript From Scratch",
+  "description": "Learn modern ES6+ JavaScript, arrays, objects, functions, and async code.",
+  "phases": [
+    {
+      "id": "phase-learn-js-1",
+      "title": "Phase 1: Core JavaScript",
+      "description": "Syntax, functions, arrays, and objects.",
+      "order": 1,
+      "topics": [
+        {
+          "slug": "fundamentals-javascript",
+          "title": "JavaScript Basics, Functions & Arrays",
+          "description": "Variables (let/const), arrow functions, array methods, and objects.",
+          "whyItMatters": "JavaScript runs everywhere in the browser and on Node.js servers.",
+          "prerequisites": [],
+          "estimatedHours": 5,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": { "primary": "res-fund-js-primary", "alternative": "res-fund-js-alt" },
+          "problemIds": ["prob-fund-1", "prob-fund-2", "prob-arr-1"],
+          "projectIdea": {
+            "title": "Interactive Quiz Script",
+            "description": "Build a scoring quiz using arrays, objects, and clean functions.",
+            "estimatedMinutes": 45
+          }
+        },
+        {
+          "slug": "web-js",
+          "title": "Closures, Async/Await & Maps",
+          "description": "Master Promises, Map/Set, and clean async patterns.",
+          "whyItMatters": "Core foundation before diving into React or Node.",
+          "prerequisites": ["fundamentals-javascript"],
+          "estimatedHours": 4,
+          "difficulty": "SOME_BASICS",
+          "track": "extended",
+          "resourceIds": { "primary": "res-fund-js-alt", "alternative": "res-hashing-primary" },
+          "problemIds": ["prob-web-2", "prob-hash-1"]
+        }
+      ]
+    }
+  ]
+}
+

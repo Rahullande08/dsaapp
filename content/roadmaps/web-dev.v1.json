@@ -1,0 +1,95 @@
+{
+  "id": "web-dev",
+  "version": "1.0.0",
+  "goal": "web-dev",
+  "language": "any",
+  "title": "Modern Web Development",
+  "description": "Learn HTML, CSS, JavaScript, React, Node.js, and SQL to build and ship real web applications.",
+  "phases": [
+    {
+      "id": "phase-web-1",
+      "title": "Phase 1: Web Foundations (HTML, CSS & JavaScript)",
+      "description": "Build accessible, responsive pages and core browser interactivity.",
+      "order": 1,
+      "topics": [
+        {
+          "slug": "web-html-css",
+          "title": "Semantic HTML & Responsive CSS",
+          "description": "Structure accessible documents and build layouts with Flexbox and Grid.",
+          "whyItMatters": "Every web app starts with clean semantic markup and predictable responsive layouts.",
+          "prerequisites": [],
+          "estimatedHours": 5,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-web-html-primary",
+            "alternative": "res-web-css-alt"
+          },
+          "problemIds": ["prob-web-1"],
+          "projectIdea": {
+            "title": "Personal Portfolio Landing Page",
+            "description": "Create a mobile-first single-page portfolio using semantic HTML and CSS Grid.",
+            "estimatedMinutes": 60
+          }
+        },
+        {
+          "slug": "web-js",
+          "title": "Modern JavaScript & Async Programming",
+          "description": "Master DOM events, closures, Promises, async/await, and fetch APIs.",
+          "whyItMatters": "Strong JavaScript fundamentals make React and backend Node.js easy to reason about.",
+          "prerequisites": ["web-html-css"],
+          "estimatedHours": 6,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-fund-js-primary",
+            "alternative": "res-fund-js-alt"
+          },
+          "problemIds": ["prob-fund-2", "prob-web-2"]
+        }
+      ]
+    },
+    {
+      "id": "phase-web-2",
+      "title": "Phase 2: React & Full-Stack Node.js",
+      "description": "Build component-driven UIs backed by REST APIs and relational databases.",
+      "order": 2,
+      "topics": [
+        {
+          "slug": "web-react",
+          "title": "React Components, State & Effects",
+          "description": "Compose interactive UI components and manage local/server state cleanly.",
+          "whyItMatters": "React is the most widely adopted frontend library across startups and tech companies.",
+          "prerequisites": ["web-js"],
+          "estimatedHours": 7,
+          "difficulty": "SOME_BASICS",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-web-react-primary"
+          },
+          "problemIds": ["prob-web-2"],
+          "projectIdea": {
+            "title": "Task & Habit Tracker App",
+            "description": "Build a React app with filtering, persistence, and clean accessible forms.",
+            "estimatedMinutes": 90
+          }
+        },
+        {
+          "slug": "web-node",
+          "title": "Node.js APIs & SQL Persistence",
+          "description": "Design REST endpoints, validate inputs, and connect a relational database.",
+          "whyItMatters": "Completes your ability to ship full-stack products independently.",
+          "prerequisites": ["web-react"],
+          "estimatedHours": 6,
+          "difficulty": "INTERMEDIATE",
+          "track": "extended",
+          "resourceIds": {
+            "primary": "res-web-node-primary"
+          },
+          "problemIds": ["prob-sql-1"]
+        }
+      ]
+    }
+  ]
+}
+

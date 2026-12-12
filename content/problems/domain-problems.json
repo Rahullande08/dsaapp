@@ -1,0 +1,179 @@
+{
+  "version": "1.0.0",
+  "problems": [
+    {
+      "id": "prob-fund-1",
+      "title": "Solve Me First (Input, Output & Functions)",
+      "platform": "HackerRank",
+      "url": "https://www.hackerrank.com/challenges/solve-me-first/problem",
+      "difficulty": "Easy",
+      "topic": "fundamentals",
+      "patternTag": "I/O & Functions",
+      "estimatedMinutes": 15,
+      "priority": "Must-do"
+    },
+    {
+      "id": "prob-fund-2",
+      "title": "FizzBuzz",
+      "platform": "LeetCode",
+      "number": 412,
+      "url": "https://leetcode.com/problems/fizz-buzz/",
+      "difficulty": "Easy",
+      "topic": "fundamentals",
+      "patternTag": "Loops & Conditionals",
+      "estimatedMinutes": 15,
+      "priority": "Must-do"
+    },
+    {
+      "id": "prob-cp-1",
+      "title": "Watermelon (4A)",
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/4/A",
+      "difficulty": "Easy",
+      "topic": "cp-basics",
+      "patternTag": "Parity & Edge Cases",
+      "estimatedMinutes": 15,
+      "priority": "Must-do"
+    },
+    {
+      "id": "prob-cp-2",
+      "title": "Weird Algorithm",
+      "platform": "CSES",
+      "url": "https://cses.fi/problemset/task/1068",
+      "difficulty": "Easy",
+      "topic": "cp-basics",
+      "patternTag": "Simulation & 64-bit Integers",
+      "estimatedMinutes": 20,
+      "priority": "Must-do"
+    },
+    {
+      "id": "prob-cp-3",
+      "title": "Way Too Long Words (71A)",
+      "platform": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/71/A",
+      "difficulty": "Easy",
+      "topic": "cp-basics",
+      "patternTag": "Fast String I/O",
+      "estimatedMinutes": 20,
+      "priority": "Should-do"
+    },
+    {
+      "id": "prob-web-1",
+      "title": "Responsive QR Code / Card Component",
+      "platform": "FrontendMentor",
+      "url": "https://www.frontendmentor.io/challenges/qr-code-component-iux_sIO_H",
+      "difficulty": "Easy",
+      "topic": "web-html-css",
+      "patternTag": "Semantic HTML + Flexbox",
+      "estimatedMinutes": 45,
+      "priority": "Must-do"
+    },
+    {
+      "id": "prob-web-2",
+      "title": "Interactive Counter & Debounced Search",
+      "platform": "LeetCode",
+      "number": 2627,
+      "url": "https://leetcode.com/problems/debounce/",
+      "difficulty": "Medium",
+      "topic": "web-js",
+      "patternTag": "Closures & Timers",
+      "estimatedMinutes": 25,
+      "priority": "Must-do"
+    },
+    {
+      "id": "prob-sql-1",
+      "number": 175,
+      "title": "Combine Two Tables (LEFT JOIN)",
+      "platform": "LeetCode",
+      "url": "https://leetcode.com/problems/combine-two-tables/",
+      "difficulty": "Easy",
+      "topic": "sql-dbms",
+      "patternTag": "SQL Joins",
+      "estimatedMinutes": 15,
+      "priority": "Must-do"
+    },
+    {
+      "id": "prob-sql-2",
+      "number": 176,
+      "title": "Second Highest Salary",
+      "platform": "LeetCode",
+      "url": "https://leetcode.com/problems/second-highest-salary/",
+      "difficulty": "Medium",
+      "topic": "sql-dbms",
+      "patternTag": "Subqueries & Aggregation",
+      "estimatedMinutes": 25,
+      "priority": "Should-do"
+    },
+    {
+      "id": "prob-oop-1",
+      "number": 155,
+      "title": "Min Stack (Encapsulation & Class Design)",
+      "platform": "LeetCode",
+      "url": "https://leetcode.com/problems/min-stack/",
+      "difficulty": "Medium",
+      "topic": "oop-design",
+      "patternTag": "Class Invariants",
+      "estimatedMinutes": 25,
+      "priority": "Must-do"
+    },
+    {
+      "id": "prob-sys-1",
+      "number": 355,
+      "title": "Design Twitter (Timeline & Fanout)",
+      "platform": "LeetCode",
+      "url": "https://leetcode.com/problems/design-twitter/",
+      "difficulty": "Medium",
+      "topic": "system-design-basics",
+      "patternTag": "Feed Design + Heap",
+      "estimatedMinutes": 40,
+      "priority": "Must-do"
+    },
+    {
+      "id": "prob-os-1",
+      "number": 1114,
+      "title": "Print in Order (Thread Synchronization)",
+      "platform": "LeetCode",
+      "url": "https://leetcode.com/problems/print-in-order/",
+      "difficulty": "Easy",
+      "topic": "operating-systems",
+      "patternTag": "Mutex / Concurrency",
+      "estimatedMinutes": 25,
+      "priority": "Must-do"
+    },
+    {
+      "id": "prob-net-1",
+      "number": 468,
+      "title": "Validate IP Address",
+      "platform": "LeetCode",
+      "url": "https://leetcode.com/problems/validate-ip-address/",
+      "difficulty": "Medium",
+      "topic": "computer-networks",
+      "patternTag": "IPv4 / IPv6 Parsing",
+      "estimatedMinutes": 30,
+      "priority": "Must-do"
+    },
+    {
+      "id": "prob-ds-1",
+      "title": "Exploratory Data Analysis Mini-Notebook",
+      "platform": "Exercism",
+      "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
+      "difficulty": "Easy",
+      "topic": "ds-ml-basics",
+      "patternTag": "DataFrames & Cleaning",
+      "estimatedMinutes": 45,
+      "priority": "Must-do"
+    },
+    {
+      "id": "prob-app-1",
+      "title": "Build a Stateful Tip & Budget Calculator Screen",
+      "platform": "Exercism",
+      "url": "https://developer.android.com/codelabs/basic-android-kotlin-compose-calculate-tip",
+      "difficulty": "Easy",
+      "topic": "app-ui",
+      "patternTag": "State Hoisting & UI",
+      "estimatedMinutes": 45,
+      "priority": "Must-do"
+    }
+  ]
+}
+

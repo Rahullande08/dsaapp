@@ -1,0 +1,31 @@
+{
+  "id": "learn-go",
+  "version": "1.0.0",
+  "goal": "learn-programming",
+  "language": "go",
+  "title": "Learn Go From Scratch",
+  "description": "Simple, fast Go syntax, slices, maps, structs, and concurrency basics.",
+  "phases": [
+    {
+      "id": "phase-learn-go-1",
+      "title": "Phase 1: Go Basics",
+      "description": "Slices, maps, structs, and interfaces.",
+      "order": 1,
+      "topics": [
+        {
+          "slug": "fundamentals-go",
+          "title": "Tour of Go: Slices, Maps & Goroutines",
+          "description": "Write idiomatic Go functions, error handling, slices, and maps.",
+          "whyItMatters": "Go powers modern cloud infrastructure and microservices.",
+          "prerequisites": [],
+          "estimatedHours": 5,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": { "primary": "res-fund-go-primary" },
+          "problemIds": ["prob-fund-1", "prob-fund-2", "prob-arr-1", "prob-hash-1"]
+        }
+      ]
+    }
+  ]
+}
+

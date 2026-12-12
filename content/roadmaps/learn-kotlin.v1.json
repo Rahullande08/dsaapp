@@ -1,0 +1,31 @@
+{
+  "id": "learn-kotlin",
+  "version": "1.0.0",
+  "goal": "learn-programming",
+  "language": "kotlin",
+  "title": "Learn Kotlin From Scratch",
+  "description": "Concise, null-safe Kotlin syntax, collections, and lambdas.",
+  "phases": [
+    {
+      "id": "phase-learn-kt-1",
+      "title": "Phase 1: Kotlin Foundations",
+      "description": "Val/var, null safety, data classes, and collections.",
+      "order": 1,
+      "topics": [
+        {
+          "slug": "fundamentals-kotlin",
+          "title": "Kotlin Tour & Collections",
+          "description": "Write clean Kotlin functions, data classes, and null-safe pipelines.",
+          "whyItMatters": "Official language for Android and modern JVM backend services.",
+          "prerequisites": [],
+          "estimatedHours": 4.5,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": { "primary": "res-fund-kotlin-primary" },
+          "problemIds": ["prob-fund-1", "prob-fund-2", "prob-arr-1", "prob-hash-1"]
+        }
+      ]
+    }
+  ]
+}
+

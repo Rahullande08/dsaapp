@@ -1,0 +1,43 @@
+{
+  "id": "learn-c",
+  "version": "1.0.0",
+  "goal": "learn-programming",
+  "language": "c",
+  "title": "Learn C Programming From Scratch",
+  "description": "Master variables, loops, arrays, pointers, and memory management in C.",
+  "phases": [
+    {
+      "id": "phase-learn-c-1",
+      "title": "Phase 1: C Core & Pointers",
+      "description": "Syntax, functions, arrays, and pointers.",
+      "order": 1,
+      "topics": [
+        {
+          "slug": "fundamentals-c",
+          "title": "C Syntax, Loops & Pointers",
+          "description": "Understand memory addresses, pointers, arrays, and strings in C.",
+          "whyItMatters": "C gives unmatched clarity on how memory and operating systems actually work.",
+          "prerequisites": [],
+          "estimatedHours": 5,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": { "primary": "res-fund-c-primary" },
+          "problemIds": ["prob-fund-1", "prob-fund-2", "prob-comp-1"]
+        },
+        {
+          "slug": "linked-list",
+          "title": "Structs & Dynamic Memory",
+          "description": "Build linked lists cleanly using struct, malloc, and free.",
+          "whyItMatters": "Essential for university systems labs and embedded work.",
+          "prerequisites": ["fundamentals-c"],
+          "estimatedHours": 4,
+          "difficulty": "SOME_BASICS",
+          "track": "extended",
+          "resourceIds": { "primary": "res-linked-list-primary" },
+          "problemIds": ["prob-ll-1", "prob-ll-2"]
+        }
+      ]
+    }
+  ]
+}
+

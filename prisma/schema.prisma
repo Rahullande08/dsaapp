@@ -1,0 +1,238 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id               String            @id @default(cuid())
+  name             String?
+  email            String            @unique
+  emailVerified    DateTime?
+  image            String?
+  username         String?           @unique
+  passwordHash     String?
+  analyticsConsent Boolean?
+  createdAt        DateTime          @default(now())
+  updatedAt        DateTime          @updatedAt
+
+  accounts          Account[]
+  sessions          Session[]
+  profile           Profile?
+  roadmaps          Roadmap[]
+  problemProgress   ProblemProgress[]
+  resourceProgress  ResourceProgress[]
+  challenges        Challenge[]
+  badges            UserBadge[]
+  githubConnection  GithubConnection?
+  activityLogs      ActivityLog[]
+}
+
+model Account {
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String?
+  access_token      String?
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String?
+  session_state     String?
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([provider, providerAccountId])
+}
+
+model Session {
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model VerificationToken {
+  identifier String
+  token      String
+  expires    DateTime
+
+  @@id([identifier, token])
+}
+
+model Profile {
+  id                String   @id @default(cuid())
+  userId            String   @unique
+  language          String
+  goal              String
+  level             String
+  diagnosticScore   Int?
+  knownTopicSlugs   String[]
+  hoursPerDay       Float
+  daysPerWeek       Int
+  targetDate        DateTime?
+  durationWeeks     Int
+  situation         String
+  timezone          String   @default("UTC")
+  locale            String   @default("en")
+  theme             String   @default("light")
+  reminderTime      String?
+  streakFreezesLeft Int      @default(2)
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Roadmap {
+  id              String     @id @default(cuid())
+  userId          String
+  templateId      String
+  templateVersion String
+  mode            String     @default("BALANCED")
+  isCompressed    Boolean    @default(false)
+  totalWeeks      Int
+  hoursPerWeek    Float
+  summaryText     String?
+  startDate       String
+  isActive        Boolean    @default(true)
+  createdAt       DateTime   @default(now())
+  updatedAt       DateTime   @updatedAt
+
+  user  User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  items PlanItem[]
+}
+
+model PlanItem {
+  id               String    @id @default(cuid())
+  roadmapId        String
+  externalId       String
+  phaseIndex       Int
+  topicSlug        String
+  itemType         String
+  refId            String
+  scheduledDate    String
+  estimatedMinutes Int
+  orderIndex       Int
+  status           String    @default("NOT_STARTED")
+  completedAt      DateTime?
+
+  roadmap Roadmap @relation(fields: [roadmapId], references: [id], onDelete: Cascade)
+
+  @@index([roadmapId, scheduledDate])
+}
+
+model ProblemProgress {
+  id               String    @id @default(cuid())
+  userId           String
+  problemId        String
+  topicSlug        String
+  status           String    @default("TODO")
+  timeTakenMinutes Int?
+  notes            String?
+  solvedAt         DateTime?
+  nextRevisionAt   String?
+  revisionStage    Int       @default(0)
+  updatedAt        DateTime  @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, problemId])
+}
+
+model ResourceProgress {
+  id          String    @id @default(cuid())
+  userId      String
+  resourceId  String
+  topicSlug   String
+  completed   Boolean   @default(false)
+  completedAt DateTime?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, resourceId])
+}
+
+model Challenge {
+  id               String   @id @default(cuid())
+  userId           String
+  title            String
+  type             String
+  targetRef        String
+  targetCount      Int
+  startDate        String
+  deadlineDate     String
+  status           String   @default("ACTIVE")
+  isPublic         Boolean  @default(false)
+  optInLeaderboard Boolean  @default(false)
+  buddyEmail       String?
+  buddyInviteToken String?  @unique
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Badge {
+  id           String      @id @default(cuid())
+  slug         String      @unique
+  name         String
+  description  String
+  category     String
+  criteriaJson String
+  users        UserBadge[]
+}
+
+model UserBadge {
+  id        String   @id @default(cuid())
+  userId    String
+  badgeId   String
+  awardedAt DateTime @default(now())
+
+  user  User  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  badge Badge @relation(fields: [badgeId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, badgeId])
+}
+
+model GithubConnection {
+  id                   String   @id @default(cuid())
+  userId               String   @unique
+  githubUserId         String
+  githubUsername       String
+  repoOwner            String
+  repoName             String
+  defaultBranch        String   @default("main")
+  encryptedAccessToken String
+  tokenIv              String
+  tokenTag             String
+  scopes               String
+  includeProfileReadme Boolean  @default(false)
+  connectedAt          DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model ActivityLog {
+  id                 String  @id @default(cuid())
+  userId             String
+  activityDate       String
+  minutesSpent       Int     @default(0)
+  problemsSolved     Int     @default(0)
+  resourcesCompleted Int     @default(0)
+  streakFreezeUsed   Boolean @default(false)
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, activityDate])
+}
+

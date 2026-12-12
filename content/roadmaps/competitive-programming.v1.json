@@ -1,0 +1,102 @@
+{
+  "id": "competitive-programming",
+  "version": "1.0.0",
+  "goal": "competitive-programming",
+  "language": "any",
+  "title": "Competitive Programming Basics",
+  "description": "From fast I/O and complexity intuition to Codeforces/CSES problem solving.",
+  "phases": [
+    {
+      "id": "phase-cp-1",
+      "title": "Phase 1: Contest Foundations",
+      "description": "Set up fast I/O, avoid overflow bugs, and estimate constraints quickly.",
+      "order": 1,
+      "topics": [
+        {
+          "slug": "cp-basics",
+          "title": "Fast I/O, Constraints & Simulation",
+          "description": "Learn 64-bit integer limits, modular thinking, and time-limit estimation.",
+          "whyItMatters": "Most early WA/TLE verdicts come from integer overflow or misreading N <= 10^5 constraints.",
+          "prerequisites": [],
+          "estimatedHours": 4,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-cp-basics-primary",
+            "alternative": "res-complexity-primary"
+          },
+          "problemIds": ["prob-cp-1", "prob-cp-2", "prob-cp-3"]
+        },
+        {
+          "slug": "sorting",
+          "title": "Sorting, Greedy & Two Pointers",
+          "description": "Combine sorting with greedy invariants and two-pointer sweeps.",
+          "whyItMatters": "Div.2 A/B/C problems heavily rely on sorting + greedy observation.",
+          "prerequisites": ["cp-basics"],
+          "estimatedHours": 5,
+          "difficulty": "SOME_BASICS",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-greedy-primary",
+            "alternative": "res-sorting-primary"
+          },
+          "problemIds": ["prob-sort-2", "prob-greedy-1", "prob-greedy-2"]
+        }
+      ]
+    },
+    {
+      "id": "phase-cp-2",
+      "title": "Phase 2: Search, Graphs & DP",
+      "description": "Level up to Div.2 C/D patterns.",
+      "order": 2,
+      "topics": [
+        {
+          "slug": "binary-search",
+          "title": "Binary Search on Answer",
+          "description": "Binary search monotonic predicates in O(n log V).",
+          "whyItMatters": "Turns complex optimization questions into simple feasibility checks.",
+          "prerequisites": ["sorting"],
+          "estimatedHours": 4.5,
+          "difficulty": "INTERMEDIATE",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-binary-search-primary",
+            "alternative": "res-binary-search-alt"
+          },
+          "problemIds": ["prob-bs-3"]
+        },
+        {
+          "slug": "graphs",
+          "title": "Graph Traversals & Shortest Paths",
+          "description": "BFS, DFS, connected components, and Dijkstra.",
+          "whyItMatters": "Essential for contest graph tasks.",
+          "prerequisites": ["binary-search"],
+          "estimatedHours": 6,
+          "difficulty": "INTERMEDIATE",
+          "track": "extended",
+          "resourceIds": {
+            "primary": "res-graphs-primary",
+            "alternative": "res-graphs-alt"
+          },
+          "problemIds": ["prob-graph-1", "prob-graph-3"]
+        },
+        {
+          "slug": "dynamic-programming",
+          "title": "Contest Dynamic Programming",
+          "description": "State transitions, knapsack, and sequence DP.",
+          "whyItMatters": "Core tool for Div.2 C/D and ICPC regionals.",
+          "prerequisites": ["cp-basics"],
+          "estimatedHours": 6,
+          "difficulty": "INTERMEDIATE",
+          "track": "extended",
+          "resourceIds": {
+            "primary": "res-dp-primary",
+            "alternative": "res-dp-alt"
+          },
+          "problemIds": ["prob-dp-1", "prob-dp-3", "prob-dp-4"]
+        }
+      ]
+    }
+  ]
+}
+

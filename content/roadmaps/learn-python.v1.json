@@ -1,0 +1,68 @@
+{
+  "id": "learn-python",
+  "version": "1.0.0",
+  "goal": "learn-programming",
+  "language": "python",
+  "title": "Learn Python From Scratch",
+  "description": "Beginner-friendly Python journey covering syntax, lists, dicts, functions, and mini projects.",
+  "phases": [
+    {
+      "id": "phase-learn-py-1",
+      "title": "Phase 1: Python Basics",
+      "description": "Learn readable Python code, loops, functions, and lists.",
+      "order": 1,
+      "topics": [
+        {
+          "slug": "fundamentals-python",
+          "title": "Python Syntax, Loops & Functions",
+          "description": "Variables, control flow, functions, and clean Pythonic idioms.",
+          "whyItMatters": "Python lets you focus on problem solving instead of boilerplate.",
+          "prerequisites": [],
+          "estimatedHours": 4.5,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": { "primary": "res-fund-python-primary", "alternative": "res-fund-python-alt" },
+          "problemIds": ["prob-fund-1", "prob-fund-2"],
+          "projectIdea": {
+            "title": "Personal Study Timer CLI",
+            "description": "Create a Pomodoro study logger that saves session counts to a text file.",
+            "estimatedMinutes": 45
+          }
+        },
+        {
+          "slug": "arrays",
+          "title": "Lists, Strings & Slicing",
+          "description": "Master Python lists, list comprehensions, and string methods.",
+          "whyItMatters": "Lists and strings power scripting, web backends, and data analysis.",
+          "prerequisites": ["fundamentals-python"],
+          "estimatedHours": 4,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": { "primary": "res-arrays-primary-python", "alternative": "res-strings-primary" },
+          "problemIds": ["prob-comp-1", "prob-arr-1", "prob-str-1"]
+        }
+      ]
+    },
+    {
+      "id": "phase-learn-py-2",
+      "title": "Phase 2: Dictionaries & Problem Solving",
+      "description": "Build confidence with dicts, sets, and Big-O basics.",
+      "order": 2,
+      "topics": [
+        {
+          "slug": "hashing",
+          "title": "Dictionaries, Sets & Complexity",
+          "description": "Count frequencies and look up items in O(1) average time.",
+          "whyItMatters": "Unlocks both real Python scripts and beginner DSA questions.",
+          "prerequisites": ["arrays"],
+          "estimatedHours": 3.5,
+          "difficulty": "SOME_BASICS",
+          "track": "extended",
+          "resourceIds": { "primary": "res-hashing-primary", "alternative": "res-complexity-primary" },
+          "problemIds": ["prob-hash-1", "prob-str-2"]
+        }
+      ]
+    }
+  ]
+}
+

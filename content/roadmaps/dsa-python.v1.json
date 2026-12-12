@@ -1,0 +1,303 @@
+{
+  "id": "dsa-python",
+  "version": "1.0.0",
+  "goal": "dsa-interviews",
+  "language": "python",
+  "title": "DSA for Coding Interviews (Python)",
+  "description": "A complete Python 3 Data Structures and Algorithms roadmap from Big-O basics to timed interview practice.",
+  "phases": [
+    {
+      "id": "phase-1-foundations",
+      "title": "Phase 1: Complexity & Linear Structures",
+      "description": "Build intuition for Big-O cost, lists, strings, dictionaries/sets, and sorting.",
+      "order": 1,
+      "topics": [
+        {
+          "slug": "complexity",
+          "title": "Time & Space Complexity",
+          "description": "Learn to estimate runtime and memory before writing Python code using Big-O notation.",
+          "whyItMatters": "Knowing Python list/dict operation costs prevents hidden O(n^2) timeouts.",
+          "prerequisites": [],
+          "estimatedHours": 2,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-complexity-primary",
+            "alternative": "res-complexity-alt"
+          },
+          "problemIds": ["prob-comp-1", "prob-comp-2"]
+        },
+        {
+          "slug": "arrays",
+          "title": "Lists, Prefix Sums & Two Pointers",
+          "description": "Master Python lists, slicing costs, sliding windows, and two-pointer sweeps.",
+          "whyItMatters": "Arrays/lists appear in nearly 40% of coding interviews.",
+          "prerequisites": ["complexity"],
+          "estimatedHours": 5,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-arrays-primary-python",
+            "alternative": "res-arrays-alt"
+          },
+          "problemIds": ["prob-arr-1", "prob-arr-2", "prob-arr-3", "prob-arr-4", "prob-arr-5"],
+          "projectIdea": {
+            "title": "Daily Expense Moving Average Script",
+            "description": "Write a clean Python script computing rolling 7-day averages and max gains.",
+            "estimatedMinutes": 45
+          }
+        },
+        {
+          "slug": "strings",
+          "title": "Strings & Sliding Window",
+          "description": "Handle palindromes, anagrams, Counter frequency maps, and sliding windows.",
+          "whyItMatters": "Python string immutability makes clean indexing and list-join patterns essential.",
+          "prerequisites": ["arrays"],
+          "estimatedHours": 4,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-strings-primary",
+            "alternative": "res-strings-alt"
+          },
+          "problemIds": ["prob-str-1", "prob-str-2", "prob-str-3", "prob-str-4"]
+        },
+        {
+          "slug": "hashing",
+          "title": "Hashing, Dicts & Sets",
+          "description": "Use dict, defaultdict, Counter, and set for O(1) lookups.",
+          "whyItMatters": "Python dicts turn quadratic lookups into clean linear passes.",
+          "prerequisites": ["arrays"],
+          "estimatedHours": 3.5,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-hashing-primary",
+            "alternative": "res-hashing-alt"
+          },
+          "problemIds": ["prob-hash-1", "prob-hash-2", "prob-hash-3"]
+        },
+        {
+          "slug": "sorting",
+          "title": "Sorting & Intervals",
+          "description": "Use Timsort, custom key functions, and interval sweep patterns.",
+          "whyItMatters": "Sorting unlocks greedy algorithms and interval merging.",
+          "prerequisites": ["arrays"],
+          "estimatedHours": 3.5,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-sorting-primary",
+            "alternative": "res-sorting-alt"
+          },
+          "problemIds": ["prob-sort-1", "prob-sort-2", "prob-sort-3"]
+        }
+      ]
+    },
+    {
+      "id": "phase-2-searching-pointers",
+      "title": "Phase 2: Search, Recursion & Linked Structures",
+      "description": "Develop logarithmic search thinking, recursion trees, and pointer discipline.",
+      "order": 2,
+      "topics": [
+        {
+          "slug": "binary-search",
+          "title": "Binary Search & Search on Answer",
+          "description": "Apply binary search and bisect on sorted and monotonic spaces.",
+          "whyItMatters": "Binary search on answer is a top big-tech interview favorite.",
+          "prerequisites": ["sorting"],
+          "estimatedHours": 4.5,
+          "difficulty": "SOME_BASICS",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-binary-search-primary",
+            "alternative": "res-binary-search-alt"
+          },
+          "problemIds": ["prob-bs-1", "prob-bs-2", "prob-bs-3", "prob-bs-4"]
+        },
+        {
+          "slug": "recursion-backtracking",
+          "title": "Recursion & Backtracking",
+          "description": "Explore decision trees cleanly using recursive helpers and state cleanup.",
+          "whyItMatters": "Essential foundation for Trees, Graphs, and Dynamic Programming.",
+          "prerequisites": ["complexity"],
+          "estimatedHours": 4.5,
+          "difficulty": "SOME_BASICS",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-recursion-primary",
+            "alternative": "res-recursion-alt"
+          },
+          "problemIds": ["prob-rec-1", "prob-rec-2", "prob-rec-3"]
+        },
+        {
+          "slug": "linked-list",
+          "title": "Linked Lists & LRU Cache",
+          "description": "Master ListNode reversal, fast/slow pointers, and OrderedDict/DLL designs.",
+          "whyItMatters": "Tests clean edge-case handling with dummy heads and references.",
+          "prerequisites": ["hashing"],
+          "estimatedHours": 4,
+          "difficulty": "SOME_BASICS",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-linked-list-primary",
+            "alternative": "res-linked-list-alt"
+          },
+          "problemIds": ["prob-ll-1", "prob-ll-2", "prob-ll-3"]
+        },
+        {
+          "slug": "stack-queue",
+          "title": "Stacks, Queues & Monotonic Stack",
+          "description": "Use collections.deque and monotonic stacks for O(n) window/range tasks.",
+          "whyItMatters": "Unlocks clean solutions to parsing, spans, and histogram problems.",
+          "prerequisites": ["arrays"],
+          "estimatedHours": 4,
+          "difficulty": "SOME_BASICS",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-stack-queue-primary",
+            "alternative": "res-stack-queue-alt"
+          },
+          "problemIds": ["prob-sq-1", "prob-sq-2", "prob-sq-3"]
+        }
+      ]
+    },
+    {
+      "id": "phase-3-trees-heaps-graphs",
+      "title": "Phase 3: Trees, Heaps & Graphs",
+      "description": "Conquer hierarchical and networked data structures.",
+      "order": 3,
+      "topics": [
+        {
+          "slug": "trees-bst",
+          "title": "Binary Trees & BST",
+          "description": "Practice DFS traversals, BFS level order, and BST validation.",
+          "whyItMatters": "Tree problems appear across nearly every onsite interview loop.",
+          "prerequisites": ["recursion-backtracking", "stack-queue"],
+          "estimatedHours": 5.5,
+          "difficulty": "INTERMEDIATE",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-trees-primary",
+            "alternative": "res-trees-alt"
+          },
+          "problemIds": ["prob-tree-1", "prob-tree-2", "prob-tree-3", "prob-tree-4"]
+        },
+        {
+          "slug": "heap",
+          "title": "Heaps & Priority Queues",
+          "description": "Use Python heapq for Top-K, K-way merge, and streaming medians.",
+          "whyItMatters": "Standard tool for scheduling and streaming order-statistics.",
+          "prerequisites": ["trees-bst"],
+          "estimatedHours": 3.5,
+          "difficulty": "INTERMEDIATE",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-heap-primary",
+            "alternative": "res-heap-alt"
+          },
+          "problemIds": ["prob-heap-1", "prob-heap-2", "prob-heap-3"]
+        },
+        {
+          "slug": "graphs",
+          "title": "Graphs, Topological Sort & Shortest Paths",
+          "description": "Model grids and dependency graphs using BFS, DFS, Kahn's algorithm, and Dijkstra.",
+          "whyItMatters": "Graphs model real-world dependencies and routing networks.",
+          "prerequisites": ["trees-bst", "heap"],
+          "estimatedHours": 6,
+          "difficulty": "INTERMEDIATE",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-graphs-primary",
+            "alternative": "res-graphs-alt"
+          },
+          "problemIds": ["prob-graph-1", "prob-graph-2", "prob-graph-3"]
+        }
+      ]
+    },
+    {
+      "id": "phase-4-dp-and-mastery",
+      "title": "Phase 4: Dynamic Programming, Specialized Patterns & Interview Mode",
+      "description": "Master memoization, greedy choices, tries, bitmasks, and timed mocks.",
+      "order": 4,
+      "topics": [
+        {
+          "slug": "dynamic-programming",
+          "title": "Dynamic Programming",
+          "description": "Turn recursive states into @lru_cache memoization and bottom-up DP tables.",
+          "whyItMatters": "Separates strong candidates in senior/new-grad final interviews.",
+          "prerequisites": ["recursion-backtracking"],
+          "estimatedHours": 6.5,
+          "difficulty": "INTERMEDIATE",
+          "track": "core",
+          "resourceIds": {
+            "primary": "res-dp-primary",
+            "alternative": "res-dp-alt"
+          },
+          "problemIds": ["prob-dp-1", "prob-dp-2", "prob-dp-3", "prob-dp-4"]
+        },
+        {
+          "slug": "greedy",
+          "title": "Greedy Algorithms",
+          "description": "Identify greedy invariants for intervals and reachability.",
+          "whyItMatters": "Saves time when a linear greedy pass replaces DP.",
+          "prerequisites": ["sorting"],
+          "estimatedHours": 3,
+          "difficulty": "INTERMEDIATE",
+          "track": "extended",
+          "resourceIds": {
+            "primary": "res-greedy-primary",
+            "alternative": "res-greedy-alt"
+          },
+          "problemIds": ["prob-greedy-1", "prob-greedy-2"]
+        },
+        {
+          "slug": "trie",
+          "title": "Tries (Prefix Trees)",
+          "description": "Implement nested dict or node-based prefix trees.",
+          "whyItMatters": "Frequently tested in autocomplete and word-board interviews.",
+          "prerequisites": ["trees-bst", "strings"],
+          "estimatedHours": 3,
+          "difficulty": "INTERMEDIATE",
+          "track": "extended",
+          "resourceIds": {
+            "primary": "res-trie-primary",
+            "alternative": "res-trie-alt"
+          },
+          "problemIds": ["prob-trie-1", "prob-trie-2"]
+        },
+        {
+          "slug": "bit-manipulation",
+          "title": "Bit Manipulation",
+          "description": "Use XOR, bitmasks, and bit shifts for O(1) space tricks.",
+          "whyItMatters": "Common interview follow-up for memory optimization.",
+          "prerequisites": ["complexity"],
+          "estimatedHours": 2.5,
+          "difficulty": "INTERMEDIATE",
+          "track": "extended",
+          "resourceIds": {
+            "primary": "res-bit-primary",
+            "alternative": "res-bit-alt"
+          },
+          "problemIds": ["prob-bit-1", "prob-bit-2"]
+        },
+        {
+          "slug": "interview-mode",
+          "title": "Interview Mode (Timed Mixed Practice)",
+          "description": "Practice mixed unseen problems under 45-minute interview timing.",
+          "whyItMatters": "Builds pattern recognition without topic spoilers.",
+          "prerequisites": ["graphs", "dynamic-programming"],
+          "estimatedHours": 4,
+          "difficulty": "ADVANCED",
+          "track": "extended",
+          "resourceIds": {
+            "primary": "res-interview-primary",
+            "alternative": "res-interview-alt"
+          },
+          "problemIds": ["prob-int-1", "prob-int-2"]
+        }
+      ]
+    }
+  ]
+}
+

@@ -1,0 +1,148 @@
+{
+  "common": {
+    "appName": "RoadMentor",
+    "loading": "Loading...",
+    "back": "Back",
+    "next": "Next",
+    "continue": "Continue",
+    "save": "Save",
+    "cancel": "Cancel",
+    "skip": "Skip",
+    "close": "Close",
+    "guestBadge": "Guest mode",
+    "signInToSave": "Sign in to save progress",
+    "recommendedBy": "Recommended by RoadMentor",
+    "openProblem": "Open problem",
+    "openResource": "Open resource",
+    "minutesShort": "min",
+    "hoursShort": "hrs",
+    "daysShort": "days",
+    "weeksShort": "weeks",
+    "emptyStateTitle": "Nothing queued here yet",
+    "emptyStateBody": "Adjust your plan or complete a prerequisite to unlock your next step."
+  },
+  "nav": {
+    "today": "Today",
+    "roadmap": "Roadmap",
+    "progress": "Progress",
+    "challenges": "Challenges",
+    "github": "GitHub",
+    "profile": "Profile"
+  },
+  "landing": {
+    "badge": "Calm, structured coding prep",
+    "headline": "One clear coding step every day, built around your time.",
+    "subheadline": "Pick your language, goal, and daily hours. Get a deterministic, trusted roadmap with curated resources, direct platform problem links, spaced revision, and one-click GitHub portfolio sync.",
+    "ctaPrimary": "Build my plan",
+    "ctaSecondary": "Continue my plan",
+    "howItWorksTitle": "How it works",
+    "step1Title": "Tell us your goal and schedule",
+    "step1Desc": "Answer 5 quick questions — from 30 minutes a day to full-time prep.",
+    "step2Title": "Follow today's single focus",
+    "step2Desc": "No endless lists. One curated resource and ordered problems each day.",
+    "step3Title": "Track, revise, and ship to GitHub",
+    "step3Desc": "Automatic 3/14/60-day revision reminders and clean GitHub solution commits."
+  },
+  "onboarding": {
+    "stepOf": "Step {current} of {total}",
+    "step1Title": "Which programming language do you want to use?",
+    "step1Hint": "You can switch or add another language later from your profile.",
+    "step2Title": "What is your main goal right now?",
+    "step2Hint": "Pick one primary focus so your daily plan stays clear and realistic.",
+    "step3Title": "What is your current coding level?",
+    "step3Hint": "Be honest — or take our optional 8-question check to place you accurately.",
+    "takeDiagnostic": "Take 8-question diagnostic",
+    "hideDiagnostic": "Skip diagnostic and choose manually",
+    "diagnosticTitle": "Quick 8-question level check",
+    "diagnosticSubmit": "Apply my level",
+    "step4Title": "How much time can you give?",
+    "step4Hint": "We fit your roadmap strictly inside your daily budget. Never overloaded.",
+    "hoursPerDayLabel": "Hours per day",
+    "daysPerWeekLabel": "Days per week",
+    "durationLabel": "Target timeline",
+    "customDateLabel": "Or pick a target date",
+    "step5Title": "Which best describes your current situation?",
+    "step5Hint": "This tunes your pace, project balance, and interview readiness.",
+    "generateBtn": "Generate my roadmap",
+    "summaryTitle": "Your personalized roadmap is ready",
+    "summaryCompressed": "Focused core plan fitted to your available hours",
+    "summaryExtended": "Full mastery plan with extended topics and projects",
+    "startTodayBtn": "Start Today's task"
+  },
+  "today": {
+    "title": "Today's focus",
+    "subtitle": "Complete one step at a time. Everything else is safely scheduled for later.",
+    "primaryTask": "Today's task",
+    "reviseSection": "Quick revise",
+    "reviseHint": "Scheduled from your spaced repetition queue (3 / 14 / 60 days).",
+    "streakLabel": "Current streak",
+    "weeklyProgressLabel": "This week",
+    "nextMilestoneLabel": "Next milestone",
+    "activeChallengeLabel": "Active challenge",
+    "missedDaysPrompt": "You have {count} earlier task(s) waiting.",
+    "rescheduleBtn": "Reschedule remaining plan",
+    "allDoneTitle": "You completed today's focus!",
+    "allDoneBody": "Great consistency. Rest up or explore an extra challenge on your Roadmap."
+  },
+  "roadmap": {
+    "title": "Your Roadmap",
+    "modeLabel": "Plan pace",
+    "modes": {
+      "RELAXED": "Relaxed",
+      "BALANCED": "Balanced",
+      "INTENSIVE": "Intensive"
+    },
+    "statuses": {
+      "NOT_STARTED": "Not started",
+      "IN_PROGRESS": "In progress",
+      "DONE": "Done",
+      "NEEDS_REVISION": "Needs revision"
+    },
+    "rescheduleBtn": "Reschedule remaining plan"
+  },
+  "topic": {
+    "whyMatters": "Why this matters for your goal",
+    "learnSection": "Learn",
+    "practiceSection": "Practice",
+    "reviseSection": "Revise",
+    "mentorSection": "Ask the mentor",
+    "mentorHint": "Focused strictly on this topic.",
+    "mentorPlaceholder": "Ask a question about this topic...",
+    "mentorUnavailable": "AI Mentor is optional and not configured on this server. Your curated resources and problems work fully offline from AI."
+  },
+  "progress": {
+    "title": "Your Progress",
+    "heatmapTitle": "Consistency calendar",
+    "difficultyTitle": "Solved by difficulty",
+    "radarTitle": "Topic mastery (solved alone)",
+    "mediumTrendTitle": "Time per Medium problem",
+    "sundayReviewTitle": "Weekly Sunday Review",
+    "badgesTitle": "Milestones & Badges"
+  },
+  "challenges": {
+    "title": "Deadline Challenges",
+    "createBtn": "Start a challenge",
+    "onTrack": "On track",
+    "slightlyBehind": "Slightly behind",
+    "behind": "Needs catch-up",
+    "leaderboardOptIn": "Opt-in challenge leaderboard"
+  },
+  "github": {
+    "title": "GitHub Portfolio Sync",
+    "connectBtn": "Connect GitHub",
+    "disconnectBtn": "Disconnect & revoke token",
+    "pushBtn": "Push to GitHub",
+    "scopeExplanation": "We only ask for repository access to create your solutions repository and commit files when you explicitly click Push."
+  },
+  "profile": {
+    "title": "Profile & Settings",
+    "appearanceTitle": "Appearance & Language",
+    "darkModeLabel": "Dark mode (optional)",
+    "rtlLabel": "Right-to-left (RTL) preview",
+    "timezoneLabel": "Timezone",
+    "privacyTitle": "Data & Privacy",
+    "exportBtn": "Export all my data (JSON)",
+    "deleteBtn": "Delete my account"
+  }
+}
+

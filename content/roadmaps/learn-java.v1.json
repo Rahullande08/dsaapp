@@ -1,0 +1,68 @@
+{
+  "id": "learn-java",
+  "version": "1.0.0",
+  "goal": "learn-programming",
+  "language": "java",
+  "title": "Learn Java From Scratch",
+  "description": "Structured Java fundamentals: syntax, OOP classes, ArrayList, HashMap, and beginner coding practice.",
+  "phases": [
+    {
+      "id": "phase-learn-java-1",
+      "title": "Phase 1: Java Syntax & Collections",
+      "description": "Variables, methods, loops, arrays, and ArrayList.",
+      "order": 1,
+      "topics": [
+        {
+          "slug": "fundamentals-java",
+          "title": "Java Basics, Loops & Methods",
+          "description": "Types, loops, methods, and basic object-oriented structure.",
+          "whyItMatters": "Builds strong type discipline used across enterprise and Android codebases.",
+          "prerequisites": [],
+          "estimatedHours": 5,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": { "primary": "res-fund-java-primary", "alternative": "res-fund-java-alt" },
+          "problemIds": ["prob-fund-1", "prob-fund-2"],
+          "projectIdea": {
+            "title": "Simple Bank Account Simulator",
+            "description": "Model deposits, withdrawals, and transaction history with a clean Java class.",
+            "estimatedMinutes": 50
+          }
+        },
+        {
+          "slug": "arrays",
+          "title": "Arrays, ArrayList & Strings",
+          "description": "Work with fixed arrays, ArrayList, and StringBuilder.",
+          "whyItMatters": "Core building blocks for every Java interview and lab.",
+          "prerequisites": ["fundamentals-java"],
+          "estimatedHours": 4.5,
+          "difficulty": "BEGINNER",
+          "track": "core",
+          "resourceIds": { "primary": "res-arrays-primary-java", "alternative": "res-strings-primary" },
+          "problemIds": ["prob-comp-1", "prob-arr-1", "prob-str-1"]
+        }
+      ]
+    },
+    {
+      "id": "phase-learn-java-2",
+      "title": "Phase 2: OOP & Collections",
+      "description": "Master HashMap, HashSet, and clean class design.",
+      "order": 2,
+      "topics": [
+        {
+          "slug": "oop-design",
+          "title": "Object-Oriented Design & HashMap",
+          "description": "Encapsulation, interfaces, and fast lookups with HashMap.",
+          "whyItMatters": "Prepares you for backend Java and DSA interviews.",
+          "prerequisites": ["arrays"],
+          "estimatedHours": 4,
+          "difficulty": "SOME_BASICS",
+          "track": "extended",
+          "resourceIds": { "primary": "res-oop-primary", "alternative": "res-hashing-primary" },
+          "problemIds": ["prob-hash-1", "prob-oop-1"]
+        }
+      ]
+    }
+  ]
+}
+
