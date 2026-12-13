@@ -2,6 +2,7 @@ import crypto from "crypto";
 import { cookies } from "next/headers";
 import { NextResponse } from "next/server";
 import { auth } from "@/lib/auth";
+import { getAppBaseUrl } from "@/lib/url";
 
 export async function GET(req: Request) {
   const session = await auth();
@@ -29,9 +30,7 @@ export async function GET(req: Request) {
     maxAge: 600,
   });
 
-  const redirectUri = `${
-    process.env.NEXT_PUBLIC_APP_URL || "http://localhost:3000"
-  }/api/github/callback`;
+  const redirectUri = `${getAppBaseUrl(req)}/api/github/callback`;
 
   const url = new URL("https://github.com/login/oauth/authorize");
   url.searchParams.set("client_id", clientId);

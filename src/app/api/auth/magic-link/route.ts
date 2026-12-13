@@ -5,6 +5,7 @@ import { prisma } from "@/lib/db";
 import { sendEmail } from "@/lib/email";
 import { checkRateLimit } from "@/lib/rate-limit";
 import { siteConfig } from "@/config/site";
+import { getAppBaseUrl } from "@/lib/url";
 
 const MagicLinkRequestSchema = z.object({
   email: z.string().email(),
@@ -43,8 +44,7 @@ export async function POST(req: Request) {
       },
     });
 
-    const baseUrl =
-      process.env.NEXT_PUBLIC_APP_URL || "http://localhost:3000";
+    const baseUrl = getAppBaseUrl(req);
     const verifyUrl = `${baseUrl}/auth/signin?email=${encodeURIComponent(
       email
     )}&token=${encodeURIComponent(rawToken)}`;
